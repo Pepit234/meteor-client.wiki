@@ -1,1 +1,0 @@
-meteor-portal-addon-1.0.0.jar
